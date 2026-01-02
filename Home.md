@@ -29,3 +29,7 @@ Our strategy is anchored by a deep understanding of two distinct user demographi
 - **Secondary Target Audience (The Overwhelmed):** Individuals, typically 35-55 years old, who are not tech-savvy and feel perpetually trapped by debt and financial stress. They may have a stable but insufficient income and are often working extra jobs just to stay afloat. They are motivated by simplicity, security, and a desperate need to break a negative cycle. This audience is our most critical design challenge.
 
 For a detailed view of the personas, check out [the Personas page](https://github.com/kaiquebuilds/prisma/wiki/Personas).
+
+## UX/UI Design
+
+Prisma's screens and design system is being designed with Figma. [Click here to see the current state of it](https://www.figma.com/design/8KpQd8icZsnr1Riu0PjUKr/Prisma?node-id=1083-118533&t=lLBoJLcyZC3XuAoJ-1).
